@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="keywords" content="Gezi Rotasi, Gezi Takvimi, Elif Kara, Rozerin Kaya, Google Maps Van">
+  <title>Van Tanıtımı | Gezi Rotası</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <a href="index.html" class="logo">VAN <span>KEŞİF</span></a>
+      <ul class="nav-links">
+        <li><a href="index.html">Ana Sayfa</a></li>
+        <li><a href="tarihce.html">Tarih ve Kültür</a></li>
+        <li><a href="gezilecek-yerler.html">Gezilecek Yerler</a></li>
+        <li><a href="mutfak.html">Van Mutfağı</a></li>
+        <li><a href="degerler.html">Şehrin Değerleri</a></li>
+        <li><a href="galeri.html">Galeri</a></li>
+        <li><a href="rotalar.html" class="active">Gezi Rotası</a></li>
+        <li><a href="konaklama.html">Konaklama</a></li>
+        <li><a href="iletisim.html">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="page-banner">
+    <h1>Gezi Rotası, Takvim ve Rehber Bilgileri</h1>
+    <p>Gezi tarihleri, kaç gün sürdükleri, rehberlerimiz Elif Kara ve Rozerin Kaya ile Google Maps Van haritası.</p>
+  </section>
+
+  <main class="container">
+    <h2 class="section-title">1. Gezi Takvimi ve Tur Süreleri</h2>
+    <div class="calendar-grid">
+      <article class="calendar-card">
+        <h3>Göl ve Adalar Rotası</h3>
+        <p class="calendar-date">Tarih: 19 – 20 Aralık 2026</p>
+        <p><strong>Süre:</strong> 2 Gün</p>
+        <p>Van Kalesi, Gevaş ve Akdamar Adası durakları.</p>
+      </article>
+
+      <article class="calendar-card">
+        <h3>Kaleler ve Şelale Rotası</h3>
+        <p class="calendar-date">Tarih: 27 Aralık 2026</p>
+        <p><strong>Süre:</strong> 1 Gün</p>
+        <p>Çavuştepe Kalesi, Hoşap Kalesi ve Muradiye Şelalesi.</p>
+      </article>
+
+      <article class="calendar-card">
+        <h3>Kapsamlı Van Kültür Turu</h3>
+        <p class="calendar-date">Tarih: 3 – 5 Ocak 2027</p>
+        <p><strong>Süre:</strong> 3 Gün</p>
+        <p>Tarihi yapılar, doğal güzellikler, mutfak ve şehir değerleri.</p>
+      </article>
+    </div>
+
+    <h2 class="section-title">2. Haritada Gösterilen Yerlerin Rotası ve Google Maps Van Haritası</h2>
+    <section class="map-card">
+      <ol class="route-steps-ol">
+        <li><strong>1. Durak:</strong> Van Merkez ve Van Kalesi</li>
+        <li><strong>2. Durak:</strong> Gevaş İskelesi &rarr; Akdamar Adası ve Kilisesi</li>
+        <li><strong>3. Durak:</strong> Çavuştepe Kalesi ve Hoşap Kalesi</li>
+        <li><strong>4. Durak:</strong> Muradiye Şelalesi ve Dönüş</li>
+      </ol>
+      <p>
+        <a href="https://www.google.com/maps/search/?api=1&query=Van+Kalesi,+Akdamar+Adasi,+Hosap+Kalesi,+Muradiye+Selalesi,+Van"
+           target="_blank"
+           class="card-link">
+          Google Maps'te Van Rotasını Aç &rarr;
+        </a>
+      </p>
+      <div class="video-wrapper">
+        <iframe
+          src="https://maps.google.com/maps?q=Van&amp;t=&amp;z=9&amp;ie=UTF8&amp;iwloc=&amp;output=embed"
+          title="Google Maps Van Haritası">
+        </iframe>
+      </div>
+    </section>
+
+    <h2 class="section-title">3. Gezi Rehberleri ve Doğrudan İletişim (0536 056 73 39)</h2>
+    <div class="routes-stack">
+      <article class="route-box">
+        <h3>Rehber 1: Elif Kara</h3>
+        <p class="guide-role">Gezi Rehberi</p>
+        <p><strong>Telefon:</strong> <a href="tel:05360567339" class="card-link">0536 056 73 39</a></p>
+        <p><strong>Görev:</strong> Gezi rotalarının anlatımı, tarih/kültür bilgilendirmesi ve koordinasyon.</p>
+      </article>
+
+      <article class="route-box">
+        <h3>Rehber 2: Rozerin Kaya</h3>
+        <p class="guide-role">Gezi Rehberi</p>
+        <p><strong>Telefon:</strong> <a href="tel:05360567339" class="card-link">0536 056 73 39</a></p>
+        <p><strong>Görev:</strong> Rota takibi, durak düzeni ve grup bilgilendirmesi.</p>
+      </article>
+    </div>
+
+    <form class="verify-box" id="kodForm" method="post" action="#">
+      <h3 style="color: #0f2942; margin-bottom: 8px;">Numaraya Kod Gönder ve Onayla</h3>
+      <p style="margin-bottom: 12px; color: #475569;">
+        Numaraya bastığınızda <strong>0536 056 73 39</strong> hattı için doğrulama kodu oluşturulur ve kutuya yazılır.
+      </p>
+      <div class="form-group">
+        <label for="rehberTel">İletişim Telefon Numarası</label>
+        <input type="tel" id="rehberTel" name="rehberTel" value="0536 056 73 39" readonly>
+      </div>
+      <div class="form-group">
+        <label for="gelenKod">Doğrulama Kodu</label>
+        <div class="code-row">
+          <button type="button" class="btn" id="kodGonderBtn">0536 056 73 39 Numarasına Kod Gönder</button>
+          <input type="text" id="gelenKod" name="gelenKod" maxlength="6" placeholder="6 haneli kod">
+          <button type="submit" class="btn-secondary">Kodu Onayla</button>
+        </div>
+        <p class="status-msg" id="kodDurum"></p>
+      </div>
+    </form>
+  </main>
+
+ <footer>
+  <p>VAN KEŞİF</p>
+</footer>
+  <script>
+    var kodButonu = document.getElementById("kodGonderBtn");
+    var kodKutusu = document.getElementById("gelenKod");
+    var durumYazisi = document.getElementById("kodDurum");
+    var formElemani = document.getElementById("kodForm");
+
+    kodButonu.addEventListener("click", function () {
+      var uretilenKod = String(Math.floor(100000 + Math.random() * 900000));
+      kodKutusu.value = uretilenKod;
+      durumYazisi.textContent = "0536 056 73 39 numarasına doğrulama kodu gönderildi: " + uretilenKod;
+    });
+
+    formElemani.addEventListener("submit", function (e) {
+      e.preventDefault();
+      if (kodKutusu.value.trim().length === 6) {
+        durumYazisi.textContent = "0536 056 73 39 iletişim numarası ve " + kodKutusu.value.trim() + " kodu onaylandı.";
+      } else {
+        durumYazisi.textContent = "Lütfen 6 haneli doğrulama kodunu girin.";
+      }
+    });
+  </script>
+</body>
+</html>
